@@ -1,0 +1,36 @@
+title: Mein kleiner GitHub Blog
+description: Worum es hier geht - naja, vieles
+author: Marcus Schwager
+url: https://mutanwulf.github.io
+lang: de
+timezone: Europe/Berlin
+permalink: /:year/:title/
+show_excerpts: true
+theme: minima
+
+# Datumsformat deutsch statt "Aug 25, 2026"
+minima:
+  date_format: "%d.%m.%Y"
+
+header_pages:
+  - index.md
+  - themen.md
+  - ueber-mich.md
+  - impressum.md
+  - datenschutz.md
+
+exclude:
+  - README.md
+
+# Beiträge nutzen automatisch das Layout "beitrag"
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: beitrag
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
