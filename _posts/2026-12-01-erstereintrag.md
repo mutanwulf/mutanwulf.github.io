@@ -7,6 +7,12 @@ tags: [Blog]
 
 Hier den Beitrag schreiben.
 
+Diese Seite habe ich nach Vorlage von
+
+https://technikweber.github.io/2026/diesen-blog-nachbauen/
+
+erstellt.
+
 <!--
   WICHTIG: Das Datum oben muss in der VERGANGENHEIT liegen, sonst baut
   Jekyll den Beitrag nicht mit. Dateiname immer JJJJ-MM-TT-titel.md
