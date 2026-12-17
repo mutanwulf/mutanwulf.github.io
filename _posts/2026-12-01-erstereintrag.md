@@ -1,7 +1,7 @@
 ---
 layout: beitrag
 title: "Erster Blog-Eintrag"
-date: 2026-12-16 09:00:00 +0200
+date: 2026-12-01 09:00:00 +0200
 tags: [Blog]
 ---
 
