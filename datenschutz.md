@@ -4,12 +4,6 @@ title: Datenschutz
 permalink: /datenschutz/
 ---
 
-Hier steht bald etwas darüber drin.
----
-layout: page
-title: Datenschutzerklärung
-permalink: /datenschutz/
----
 
 ## 1. Verantwortlicher
 
